@@ -13,7 +13,7 @@ Q. getter 는 조회에만 쓰면 되나요?<br>
 A. ㅇㅇ 맞아요.<br>
 객체를 분리(DTO)하면 getter 를 안 쓰고 할 수도 있긴합니다.<br>
 DTO 에서는 setter, getter 를 써도 됩니다. 다만 핵심 비즈니스 로직을 구현하는 domain 에서는 setter, getter 를 쓰지 말라는 의미입니다 !<br>
-getter 안 쓰려고 시간 너무 보내는 것 보다 그냥 getter 를 쓰세요.<br>
+getter 안 쓰려고 시간 너무 보내는 것 보다 어쩔 방법이 떠오르지 않을 때는 그냥 getter 를 쓰세요.<br>
 <br>
 Q. VO는 뭔가요?<br>
 A. Value Object. 초기화가 되면 상태를 절대 변경할 수 없는 객체들을 말한다.<br>
