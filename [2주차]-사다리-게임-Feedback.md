@@ -18,3 +18,6 @@ getter 안 쓰려고 시간 너무 보내는 것 보다 그냥 getter 를 쓰세
 Q. VO는 뭔가요?<br>
 A. Value Object. 초기화가 되면 상태를 절대 변경할 수 없는 객체들을 말한다.<br>
 DTO(Data Transfer Object)는 상태 변화가 가능하다.<br>
+<br>
+Q. Domain 객체의 인스턴스 변수와 해당 객체의 DTO의 인스턴스 변수는 항상 같아야 하나요?<br>
+A. 다를 가능성이 많을 수 있다. 잘 설계된 경우 오히려 똑같은 경우가 없을 수 있다.<br>
