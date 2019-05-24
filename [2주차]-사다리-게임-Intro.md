@@ -3,7 +3,7 @@
 * 링크 : [우아한 테크코스 페이지](https://techcourse.woowahan.com/s/1aKh56So/lt/kaS1TYkV)
 * 페어 : 권민철, [김효건](https://github.com/men7627)
 * 나의 브랜치 : [Git branch](https://github.com/woowacourse/java-ladder/tree/MrKwon)
-* 써머(백지한)님의 피드백 : [Conversations](https://github.com/woowacourse/java-ladder/pull/5)
+* [써머(백지한)](https://github.com/jihan805)님의 피드백 : [Conversations](https://github.com/woowacourse/java-ladder/pull/5)
 
 ## Test Driven Development(TDD, 테스트 주도 개발)
 > 단위테스트 만드는 연습을 먼저 하자 !
